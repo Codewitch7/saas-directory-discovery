@@ -46,4 +46,4 @@ A clean CSV with the following columns:
 ## Built by
 
 Rebecca Akparanta — GTM Engineer
-Portfolio: rebeccaakparanta.vercel.app
+Portfolio: rebecca.juaos.com
